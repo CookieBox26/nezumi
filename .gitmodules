@@ -1,0 +1,3 @@
+[submodule "backyard"]
+	path = backyard
+	url = git@github.com:CookieBox26/nezumi_backyard.git
